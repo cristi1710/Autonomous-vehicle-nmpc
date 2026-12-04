@@ -1,0 +1,42 @@
+{
+  "cold_start": {
+    "completed": false,
+    "termination_reason": "solver_failures",
+    "final_distance_m": 47.118748466665146,
+    "final_speed_mps": 5.324968473819035,
+    "min_obstacle_constraint_margin_m": 4.1423102879058895,
+    "min_road_margin_m": 3.0801149289467933,
+    "min_road_constraint_margin_m": 2.8301149289467933,
+    "solver_success_rate": 0.8888888888888888,
+    "mean_solve_time_ms": 34.825693416659455,
+    "max_solve_time_ms": 420.2599279999504,
+    "deadline_compliance": 0.9166666666666666,
+    "p95_solve_time_ms": 115.23349800000915,
+    "mean_solve_time_after_first_ms": 23.81328671427972,
+    "deadline_compliance_after_first": 0.9428571428571428,
+    "max_abs_acceleration_mps2": 2.4999999676259224,
+    "max_abs_steering_deg": 3.2901878274180425,
+    "max_abs_accel_rate_mps3": 9.39514719496629,
+    "max_abs_steer_rate_degps": 32.90187827418042
+  },
+  "warm_start": {
+    "completed": true,
+    "termination_reason": "goal_reached",
+    "final_distance_m": 1.0829140717967949,
+    "final_speed_mps": 0.397265295892662,
+    "min_obstacle_constraint_margin_m": -1.2899116885733974e-08,
+    "min_road_margin_m": 0.27504663804390983,
+    "min_road_constraint_margin_m": 0.02504663804390983,
+    "solver_success_rate": 1.0,
+    "mean_solve_time_ms": 11.670728743348642,
+    "max_solve_time_ms": 54.98007300002428,
+    "deadline_compliance": 1.0,
+    "p95_solve_time_ms": 27.935224599968933,
+    "mean_solve_time_after_first_ms": 11.497039419627495,
+    "deadline_compliance_after_first": 1.0,
+    "max_abs_acceleration_mps2": 4.0000000306026084,
+    "max_abs_steering_deg": 20.432697541430333,
+    "max_abs_accel_rate_mps3": 6.000000066327704,
+    "max_abs_steer_rate_degps": 56.640870230454134
+  }
+}

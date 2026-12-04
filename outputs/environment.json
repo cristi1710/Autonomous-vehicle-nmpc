@@ -1,0 +1,12 @@
+{
+  "generated_at_utc": "2026-12-04T20:13:45.799945+00:00",
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python_version": "3.12.3",
+  "processor": "x86_64",
+  "casadi_version": "3.8.1",
+  "numpy_version": "2.5.3",
+  "solver": "IPOPT via CasADi Opti",
+  "nmpc_dt_s": 0.1,
+  "nmpc_default_horizon": 20,
+  "note": "Solver timings depend on CPU, OS, library builds and load; simulation does not establish hard real-time guarantees."
+}

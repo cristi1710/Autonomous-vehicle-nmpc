@@ -1,0 +1,20 @@
+{
+  "completed": true,
+  "termination_reason": "goal_reached",
+  "final_distance_m": 1.0829140717967949,
+  "final_speed_mps": 0.397265295892662,
+  "min_obstacle_constraint_margin_m": -1.2899116885733974e-08,
+  "min_road_margin_m": 0.27504663804390983,
+  "min_road_constraint_margin_m": 0.02504663804390983,
+  "solver_success_rate": 1.0,
+  "mean_solve_time_ms": 16.159471761085094,
+  "max_solve_time_ms": 288.21075599989854,
+  "deadline_compliance": 0.9911504424778761,
+  "p95_solve_time_ms": 33.22875419999036,
+  "mean_solve_time_after_first_ms": 13.730442437524257,
+  "deadline_compliance_after_first": 1.0,
+  "max_abs_acceleration_mps2": 4.0000000306026084,
+  "max_abs_steering_deg": 20.432697541430333,
+  "max_abs_accel_rate_mps3": 6.000000066327704,
+  "max_abs_steer_rate_degps": 56.640870230454134
+}
