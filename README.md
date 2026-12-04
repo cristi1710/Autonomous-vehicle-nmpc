@@ -4,8 +4,6 @@ A Python project that uses **Nonlinear Model Predictive Control (NMPC)** to guid
 
 ![Vehicle trajectory](outputs/trajectory_presentation.png)
 
-**Full technical document (Romanian):** [PROJECT_NMPC_COMPLETE.pdf](PROJECT_NMPC_COMPLETE.pdf). It includes the mathematical formulation, results, limitations and the main implementation choices.
-
 ## What the project does
 
 At each simulation step, the controller:
@@ -88,17 +86,17 @@ These scripts compare `N = 10, 20, 40` and cold-start versus warm-start. They sa
 
 Reference closed-loop run, provided from **WSL2 on 3 December 2026** (see `outputs/metrics.json` and `outputs/environment.json`):
 
-| Metric | Result |
-| --- | ---: |
-| Reached destination | Yes |
-| Applied control steps | 113 |
-| Final distance to goal | 1.083 m |
+| Metric |    Result |
+| --- |----------:|
+| Reached destination |       Yes |
+| Applied control steps |       113 |
+| Final distance to goal |   1.083 m |
 | Final speed | 0.397 m/s |
 | Successful solver attempts | 113 / 113 |
-| Mean solve time | 13.58 ms |
-| P95 solve time | 26.61 ms |
-| Maximum solve time | 297.57 ms |
-| Under 100 ms control period | 99.12% |
+| Mean solve time |  12.38 ms |
+| P95 solve time |  26.15 ms |
+| Maximum solve time | 147.37 ms |
+| Under 100 ms control period |    99.12% |
 
 The first solve takes longer than the control period. **These numbers do not establish hard real-time performance.** Timings vary with the machine and solver environment. Benchmark runs can also follow different trajectories: the cold-start run in the included comparison did not reach the goal, so its timing is not a controlled same-state speedup measurement.
 
